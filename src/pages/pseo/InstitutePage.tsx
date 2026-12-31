@@ -652,7 +652,7 @@ const InstitutePage = () => {
                     {/* Bottom Section */}
                     <div className="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
                         <p className="text-gray-500 text-sm">
-                            © 2026 Engram. Open source and always free.
+                            © 2027 Engram. Open source and always free.
                         </p>
                         <p className="text-gray-400 text-sm mt-4 md:mt-0 flex items-center">
                             Made with <span className="mx-1 text-red-500">❤️</span> by{' '}
